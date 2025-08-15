@@ -1,0 +1,13 @@
+
+
+body{
+    background: linear-gradient(to right,#FFEFBA,#FFFFFF);
+}
+.btn{
+    background: linear-gradient(to right,#FFE259,#FFA751);
+border-radius: 20px;
+}
+
+.mybtn{
+    background: linear-gradient(to right,#FF4E50,#F9D423);
+}
